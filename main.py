@@ -1,3 +1,14 @@
+"""What the smart fridge judges you for at 2 a.m.
+
+The fridge has a camera, a screen, and a front-row seat
+to the nightly leftover inspection that ends, somehow,
+with shredded cheese eaten straight from the bag.
+Calling the human a raccoon with a mortgage lands the
+judgment: wild behaviour, adult responsibilities.
+The program below simply writes the line to entry.txt,
+after checking it fits the competition's character gate.
+"""
+
 import os
 
 ENTRY = "2 a.m. again: you opened me, stared at the same leftovers, and chose shredded cheese straight from the bag like a raccoon with a mortgage."
